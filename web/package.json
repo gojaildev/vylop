@@ -17,7 +17,7 @@
     "file-saver": "^2.0.5",
     "framer-motion": "^13.5.1",
     "jszip": "^3.10.2",
-    "lucide-react": "^1.91.0",
+    "lucide-react": "^1.94.0",
     "monaco-editor": "^0.58.0",
     "monaco-vim": "^0.4.1",
     "react": "^19.3.1",
@@ -25,7 +25,7 @@
     "react-hot-toast": "^2.6.1",
     "react-icons": "^5.7.0",
     "react-markdown": "^10.1.0",
-    "react-router-dom": "^7.18.7",
+    "react-router-dom": "^7.18.8",
     "react-split": "^2.0.14",
     "sockjs-client": "^1.6.1",
     "stompjs": "^2.3.3",
@@ -53,7 +53,7 @@
     "jsdom": "^30.1.3",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.2.1",
-    "vite": "^8.4.3",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
   "overrides": {
